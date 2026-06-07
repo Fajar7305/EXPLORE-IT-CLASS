@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "judul": "IECLOP official Website (2025)",
+    "deskripsi": "Ini adalah deskripsi sementara untuk Project 1. Proyek ini masih dalam tahap pengembangan dan akan segera diperbarui dengan informasi yang lebih lengkap dan akurat.",
+    "gambar": "public\\assets\\experience1.png",
+    "tech": ["Flutter", "Laravel", "MySQL", "REST API"],
+    "link": "https://github.com/riski/panganku-egrocery"
+  },
+  {
+    "id": 2,
+    "judul": "Digital Marketer",
+    "deskripsi": "Ini adalah deskripsi sementara untuk Project 2. Detail lebih lanjut mengenai fitur, teknologi, dan tujuan proyek ini akan ditambahkan dalam waktu dekat.",
+    "gambar": "public\\assets\\experience2.png",
+    "tech": ["React.js", "Laravel", "Inertia.js", "Tailwind CSS"],
+    "link": "https://github.com/riski/ukm-policy-web"
+  },
+  {
+    "id": 3,
+    "judul": "Organisasi",
+    "deskripsi": "Ini adalah deskripsi sementara untuk Project 3. Konten ini bersifat placeholder dan akan digantikan dengan deskripsi asli setelah proyek selesai didokumentasikan.",
+    "gambar": "public\\assets\\experience3.png",
+    "tech": ["Laravel", "Tailwind CSS", "MySQL"],
+    "link": "https://github.com/riski/upzis-pnl"
+  },
+  {
+    "id": 4,
+    "judul": "Amir FORDIMA",
+    "deskripsi": "Ini adalah deskripsi sementara untuk Project 3. Konten ini bersifat placeholder dan akan digantikan dengan deskripsi asli setelah proyek selesai didokumentasikan.",
+    "gambar": "public\\assets\\Fordima_dreaminaFajar.jpeg",
+    "tech": ["Laravel", "Tailwind CSS", "MySQL"],
+    "link": "https://github.com/riski/upzis-pnl"
+  }
+]

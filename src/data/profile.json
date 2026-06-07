@@ -1,0 +1,12 @@
+{
+  "nama": "Muhammad Fajar",
+  "peran": "Frontend Web Developer",
+  "bio": "Mahasiswa prodi TI di Politeknik Negeri Lhokseumawe yang berfokus pada pengembangan tampilan website yang modern dan interaktif.",
+  "kontak": {
+    "email": "https://mail.google.com/",
+    "github": "https://github.com/mriskisyahputraa2",
+    "linkedin": "https://www.linkedin.com/",
+    "instagram": "https://www.instagram.com/"
+  },
+  "foto": "/assets/foto-profile2.webp"
+}
